@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prazo em dias úteis</title>
+</head>
+<body>
+  <main>
+    <h1>Prazo em dias úteis</h1>
+    <form id="prazo-form">
+      <label>Data de abertura <input type="date" id="data" required></label>
+      <label>Dias úteis <input type="number" id="dias" min="1" value="5" required></label>
+      <label>Feriados (AAAA-MM-DD, separados por vírgula) <input type="text" id="feriados" placeholder="2026-12-08"></label>
+      <button type="submit">Calcular</button>
+    </form>
+    <p id="resultado" aria-live="polite"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

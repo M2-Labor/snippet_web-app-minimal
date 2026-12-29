@@ -1,0 +1,9 @@
+{
+  "name": "web-app-minimal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Snippet executavel: pagina HTML + JS com validacao e testes (sem dependencias)",
+  "scripts": {
+    "test": "node --test"
+  }
+}
